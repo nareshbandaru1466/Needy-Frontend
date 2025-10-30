@@ -1,0 +1,58 @@
+.buy-container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 30px 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  font-family: 'Arial', sans-serif;
+  color: #333;
+  text-align: center;
+}
+
+.buy-container h2 {
+  font-weight: 700;
+  font-size: 2rem;
+  margin-bottom: 24px;
+  color: #222;
+}
+
+.buy-container ul {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 25px;
+  text-align: left;
+}
+
+.buy-container ul li {
+  font-size: 1.1rem;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  color: #555;
+}
+
+.buy-container h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #111;
+}
+
+.pay-now-btn {
+  background-color: #f37254;
+  color: white;
+  border: none;
+  padding: 15px 40px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(243, 114, 84, 0.5);
+  transition: background-color 0.3s ease;
+}
+
+.pay-now-btn:hover {
+  background-color: #d6553a;
+}

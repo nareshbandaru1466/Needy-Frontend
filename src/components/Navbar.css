@@ -1,0 +1,227 @@
+* {
+     
+     box-sizing: border-box;
+     font-family: Arial, sans-serif;
+     /* Using a common, clean font */
+}
+
+/* --- Main Navbar Styling --- */
+
+.navbar {
+     /* Using the Amazon-like dark blue/black background */
+     background-color:#677BE6;
+     padding: 10px 0;
+     /* Adjusted padding */
+     display: flex;
+     justify-content: center;
+     color: white;
+     
+}
+
+.container {
+     width: 95%;
+     /* Increased width to utilize space */
+     max-width: 1500px;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     gap: 15px;
+     /* Spacing between main sections */
+}
+
+/* --- Brand and Delivery Location (Left Section) --- */
+
+.nav-left {
+     display: flex;
+     align-items: flex-end;
+     /* Aligning the brand and delivery location */
+     gap: 10px;
+     white-space: nowrap;
+     /* Prevent elements from wrapping */
+}
+
+.brand {
+     display: flex;
+     align-items: center;
+     padding: 0 5px;
+     cursor: pointer;
+}
+
+.logo {
+     width: 100px;
+     /* Slightly smaller logo for better fit */
+     height: 30px;
+     object-fit: contain;
+
+}
+
+.deliver-to {
+     display: flex;
+     flex-direction: column;
+     font-size: 12px;
+     padding: 0 5px;
+     line-height: 1.2;
+     cursor: pointer;
+}
+
+.location-icon,
+.deliver-text {
+     color: #ccc;
+}
+
+.location-text {
+     font-weight: bold;
+}
+
+/* --- Search Bar (Center Section) --- */
+
+.nav-center {
+     flex-grow: 1;
+     /* Allows the search bar to take up available space */
+     max-width: 800px;
+}
+
+.search-bar {
+     display: flex;
+     border-radius: 5px;
+     overflow: hidden;
+     height: 40px;
+     /* Set a fixed height */
+}
+
+.search-dropdown {
+     padding: 0 10px;
+     border: none;
+     background-color: #f3f3f3;
+     /* Light grey background for dropdown */
+     border-right: 1px solid #ccc;
+     cursor: pointer;
+     font-size: 14px;
+     color: #555;
+     outline: none;
+}
+
+.search-input {
+     flex-grow: 1;
+     padding: 5px 10px;
+     border: none;
+     outline: none;
+     font-size: 16px;
+}
+
+.search-button {
+     border: none;
+     /* Amazon's search button color */
+     background-color:#F6F8FC;
+     color: #131921;
+     padding: 0 15px;
+     cursor: pointer;
+     font-size: 18px;
+     transition: background-color 0.1s;
+}
+
+.search-button:hover {
+     background-color: #f3a847;
+}
+
+/* --- Login/Sign Up Buttons and Cart (Right Section) --- */
+
+.nav-right {
+     display: flex;
+     align-items: center;
+     gap: 15px;
+     font-size: 14px;
+     white-space: nowrap;
+}
+
+/* Styling for the Login/Sign Up buttons */
+.buttons {
+     display: flex;
+     gap: 5px;
+     /* Spacing between the buttons */
+     padding: 5px 0;
+}
+
+.buttons .btn {
+     padding: 8px 15px;
+     border: 1px solid #131921;
+     /* Match background color */
+     background-color: transparent;
+     /* Make background transparent */
+     color: white;
+     /* Text color */
+     border-radius: 4px;
+     cursor: pointer;
+     font-size: 14px;
+     transition: background-color 0.1s;
+}
+
+.buttons .btn:hover {
+     background-color: #232f3e;
+     /* Slight hover effect */
+}
+
+.buttons .btn.primary {
+     /* Keeping a prominent Sign Up button */
+     background-color: #f0c14b;
+     color: #111;
+     font-weight: bold;
+     border-color: #a88734 #9c7e31 #846a29;
+}
+
+.buttons .btn.primary:hover {
+     background-color: #ddb347;
+}
+
+/* Cart Specific Styling */
+.cart {
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+     font-size: 14px;
+     padding: 5px;
+     cursor: pointer;
+     min-width: 60px;
+     /* Give cart some space */
+     text-align: center;
+}
+
+.cart-icon {
+     font-size: 30px;
+     /* Large icon */
+     line-height: 1;
+}
+
+.cart-text {
+     font-weight: bold;
+     font-size: 12px;
+     line-height: 1;
+     margin-top: 2px;
+}
+
+/* --- Categories Bar (Bottom Bar) --- */
+
+.categories {
+     /* Amazon-like lower bar color */
+     background-color: #232F3E;
+     color: white;
+     padding: 5px 20px;
+     display: flex;
+     align-items: center;
+}
+
+.categories a {
+     margin-right: 15px;
+     color: white;
+     text-decoration: none;
+     font-weight: 500;
+     font-size: 14px;
+     padding: 5px;
+     transition: color 0.1s;
+}
+
+.categories a:hover {
+     color: #FEBD69;
+     /* Hover effect */
+}

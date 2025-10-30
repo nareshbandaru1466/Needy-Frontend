@@ -1,0 +1,56 @@
+.wholebox {
+  max-width: 100%;
+  background-color: #F6F8FC;
+  padding: 5px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.urban-hoodie-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 60px 40px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  color: white;
+  font-family: 'Arial', sans-serif;
+  
+}
+
+.hoodie-content { flex: 1; max-width: 300px; }
+.brand-tag { font-size: 1rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 15px; opacity: 0.9; }
+.product-title { font-size: 3.5rem; font-weight: 900; line-height: 1.1; margin: 0 0 30px 0; text-transform: uppercase; letter-spacing: 2px; }
+.shop-now-btn { background: transparent; color: white; border: 2px solid white; padding: 15px 40px; font-size: 1.1rem; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; cursor: pointer; transition: all 0.3s ease; margin-bottom: 25px; border-radius: 30px; }
+.shop-now-btn:hover { background: white; color: #667eea; transform: translateY(-2px); box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); }
+.price { font-size: 2.5rem; font-weight: 700; color: #ffd700; }
+.hoodie-image { flex: 1; display: flex; justify-content: center; align-items: center; }
+.image-placeholder { width: 300px; height: 300px; background: rgba(255, 255, 255, 0.1); border-radius: 20px; display: flex; align-items: center; justify-content: center; border: 2px dashed rgba(255, 255, 255, 0.3); }
+.image-placeholder span { color: rgba(255, 255, 255, 0.7); font-size: 1.2rem; font-weight: 600; }
+
+/* Promo Card styles */
+.promo-card { position: relative; width: 250px; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,0.08); margin: 16px; }
+.promo-image { width: 100%; display: block; }
+.promo-overlay { position: absolute; bottom: 0; width: 100%; background: rgba(255, 100, 50, 0.9); color: #fff; text-align: center; padding: 18px 0 14px 0; }
+.kids-wear { margin: 0; font-size: 1.1rem; font-weight: 500; }
+.discount { margin: 8px 0 6px 0; font-size: 1.5rem; font-weight: bold; }
+.shop-now { background: #fff; color: #e0572e; border: none; border-radius: 4px; padding: 7px 18px; font-size: 1rem; cursor: pointer; margin-top: 4px; font-weight: bold; box-shadow: 0 2px 6px rgba(0,0,0,0.04); transition: background 0.2s; }
+.shop-now:hover { background: #ffe5d5; }
+
+/* Responsive Design */
+@media (max-width: 968px) {
+  .urban-hoodie-container { flex-direction: column; text-align: center; padding: 40px 20px; }
+  .hoodie-content { max-width: 100%; margin-bottom: 40px; }
+  .product-title { font-size: 2.8rem; }
+  .image-placeholder { width: 300px; height: 300px; }
+}
+@media (max-width: 480px) {
+  .urban-hoodie-container { padding: 30px 15px; }
+  .product-title { font-size: 2.2rem; }
+  .price { font-size: 2rem; }
+  .shop-now-btn { padding: 12px 30px; font-size: 1rem; }
+  .image-placeholder { width: 250px; height: 250px; }
+}
